@@ -1,5 +1,5 @@
 {
-  "gecontroleerd": "2026-12-02",
+  "gecontroleerd": "2026-12-14",
   "aanbieders": {
     "KPN": {
       "beperkt": "€18,50",
@@ -8,7 +8,7 @@
       "actie": null,
       "onbeperkt": "€27,50",
       "extra": null,
-      "actie_onbeperkt": "Black Friday op onbeperkt: €0,50 korting op Unlimited 50, €3,50 op Unlimited 400 en €4 op Superunlimited; al verwerkt in de prijs van €27,50",
+      "actie_onbeperkt": "Korting op onbeperkt: €0,50 op Unlimited 50, €3,50 op Unlimited 400 en €4 op Superunlimited; al verwerkt in de prijs van €27,50",
       "affiliate_url": "https://glp8.net/c/?si=19860&li=1858286&wi=448064&ws=&dl=shop%2Fmobiel%2Fsim-only%2F"
     },
     "Budget Thuis Mobiel": {
@@ -37,10 +37,10 @@
       "extra": "Onbeperkt bellen €1 per maand extra; een dataplafond ook €1 per maand."
     },
     "Youfone": {
-      "beperkt": "€5",
-      "data": "1 GB",
+      "beperkt": "€7",
+      "data": "5 GB",
       "looptijd": "2 jaar",
-      "actie": "10, 30, 40 of 50 GB de eerste 12 maanden voor €1 per maand",
+      "actie": "Eerste 12 maanden €3,50 per maand",
       "onbeperkt": null,
       "extra": "Onbeperkt bellen €1 per maand extra; dataplafond en sneller 5G €0,50 per maand.",
       "affiliate_url": "https://www.awin1.com/cread.php?awinmid=8505&awinaffid=3155546"
@@ -49,7 +49,7 @@
       "beperkt": "€15",
       "data": "3 GB",
       "looptijd": "2 jaar",
-      "actie": null,
+      "actie": "€2,50 korting op de bundels met 15 GB en 30 GB",
       "onbeperkt": "€25",
       "extra": "Onder de 28 jaar tot €10 extra korting. Onbeperkt bellen €2,50 per maand extra.",
       "actie_onbeperkt": "Black Friday op onbeperkt: €3,50 korting op Unlimited Start en Unlimited Plus, al verwerkt in de prijs van €25"
@@ -67,7 +67,7 @@
       "beperkt": "€7",
       "data": "5 GB",
       "looptijd": "2 jaar",
-      "actie": "Eerste 12 maanden €4,50 per maand, ook voor 40 GB",
+      "actie": "Eerste 6 maanden €1 per maand",
       "onbeperkt": null,
       "extra": "Onbeperkt bellen en kostenplafond nu gratis."
     },
@@ -75,10 +75,11 @@
       "beperkt": "€14",
       "data": "2 GB",
       "looptijd": "2 jaar",
-      "actie": null,
+      "actie": "€1,50 korting op de bundels met 10 GB en 20 GB",
       "onbeperkt": "€25",
       "extra": null,
-      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=8389&awinaffid=3155546"
+      "affiliate_url": "https://www.awin1.com/cread.php?awinmid=8389&awinaffid=3155546",
+      "actie_onbeperkt": "Korting op onbeperkt: €3,50 op Unlimited Basis"
     },
     "Ben": {
       "beperkt": "€8",
@@ -102,7 +103,7 @@
       "beperkt": "€4",
       "data": "1 GB",
       "looptijd": "2 jaar",
-      "actie": "Tijdelijke korting in het eerste jaar; hoeveel verschilt per bundel",
+      "actie": "Korting de eerste 6 of 12 maanden; hoeveel en hoe lang verschilt per bundel",
       "onbeperkt": null,
       "extra": null,
       "affiliate_url": "https://www.awin1.com/cread.php?awinmid=116137&awinaffid=3155546&ued=https%3A%2F%2Fwww.lycamobile.nl%2Fsim-only%2Fnl%2Fbundles%2Fsim-only-deals%2F%2324-months"
